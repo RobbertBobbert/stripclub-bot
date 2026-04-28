@@ -1,0 +1,29 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Файлы БД
+users.json
+photo_db.json
+promotions_data.json
+mailings.json
+
+# Конфиги с секретами
+.env
+
+# Папка с фото
+photos/
+
+# Файлы IDE
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
